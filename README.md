@@ -2,8 +2,6 @@
 
 Automatically rejects cookie consent banners before you ever see them — free, open source, no tracking.
 
-![Screenshot](screenshots/popup.png)
-
 ## What it does
 
 Cookie Consent Killer injects into every page and scans for cookie consent dialogs on load and after (via MutationObserver), so banners that appear late or dynamically are still caught. It matches elements against `rules.json` and clicks the reject button automatically — no interaction required. Every dismissal is recorded in an on-device dashboard so you can see how many banners have been blocked today, all time, and per site. No data ever leaves your browser.
@@ -20,10 +18,6 @@ Cookie Consent Killer injects into every page and scans for cookie consent dialo
 - Fully open source, no tracking, no ads, no accounts
 
 ## Installation
-
-### From Chrome Web Store
-
-[Install from Chrome Web Store](#)
 
 ### Manual install (developer mode)
 
