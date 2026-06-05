@@ -1,0 +1,138 @@
+{
+  "rules": [
+    {
+      "id": "cookiebot",
+      "banner": "#CybotCookiebotDialog",
+      "reject": "#CybotCookiebotDialogBodyButtonDecline"
+    },
+    {
+      "id": "onetrust",
+      "banner": "#onetrust-banner-sdk, #onetrust-consent-sdk",
+      "reject": "#onetrust-reject-all-handler, .ot-pc-refuse-all-handler"
+    },
+    {
+      "id": "trustarc",
+      "banner": "#truste-consent-track, .truste-overlay, #teconsent",
+      "reject": ".truste-button2, #teconsent a[href*='optout']"
+    },
+    {
+      "id": "quantcast",
+      "banner": ".qc-cmp2-container, #qc-cmp2-container",
+      "reject": ".qc-cmp2-summary-buttons button:last-child, [data-id='bannerRejectAllButton']"
+    },
+    {
+      "id": "didomi",
+      "banner": "#didomi-host, #didomi-popup",
+      "reject": "#didomi-notice-disagree-button, .didomi-continue-without-agreeing, [id*='didomi-button-disagree']"
+    },
+    {
+      "id": "cookieyes",
+      "banner": ".cky-consent-container, #cky-consent",
+      "reject": ".cky-btn-reject, [data-cky-tag='reject-button']"
+    },
+    {
+      "id": "iubenda",
+      "banner": "#iubenda-cs-banner, .iubenda-cs-container",
+      "reject": ".iubenda-cs-reject-btn, #iubenda-cs-reject-btn"
+    },
+    {
+      "id": "usercentrics",
+      "banner": "#usercentrics-root",
+      "reject": "[data-testid='uc-deny-all-button'], button[data-testid='uc-deny-all']"
+    },
+    {
+      "id": "axeptio",
+      "banner": "#axeptio_overlay, .axeptio_widget",
+      "reject": ".axeptio-btn--decline, [class*='axeptio'][class*='decline']"
+    },
+    {
+      "id": "klaro",
+      "banner": ".klaro .cookie-modal, .klaro .cookie-notice",
+      "reject": ".klaro .cn-decline, .klaro button.decline"
+    },
+    {
+      "id": "civic",
+      "banner": "#ccc, #ccc-overlay",
+      "reject": "#ccc-reject-settings, .ccc-notify-reject"
+    },
+    {
+      "id": "cookieconsent",
+      "banner": ".cc-window, .cc-banner",
+      "reject": ".cc-deny, .cc-decline"
+    },
+    {
+      "id": "consentmanager",
+      "banner": "#cmpbox, #cmpbox2",
+      "reject": "#cmpwelcomebtnno, .cmpwelcomebtndeny, a[aria-label*='Reject'], a[aria-label*='Deny']"
+    },
+    {
+      "id": "cookiehub",
+      "banner": ".ch2-container, .ch2-dialog",
+      "reject": ".ch2-deny-all-btn, [data-ch2-action='deny']"
+    },
+    {
+      "id": "complianz",
+      "banner": "#cmplz-cookiebanner-container, .cmplz-cookiebanner",
+      "reject": ".cmplz-deny, [data-cc='reject']"
+    },
+    {
+      "id": "borlabs",
+      "banner": "#BorlabsCookieBox, ._bCookieBar",
+      "reject": "._bCookieBarDecline, #BorlabsCookieBox a.borlabs-cookie-decline"
+    },
+    {
+      "id": "cookieinformation",
+      "banner": "#cookie-information-template-wrapper, #coiOverlay",
+      "reject": "#declineButton, [id*='coiDeclineButton']"
+    },
+    {
+      "id": "admiral",
+      "banner": ".admiral-consent, [id*='admiral-consent']",
+      "reject": "[id*='admiral-reject'], [class*='admiral'][class*='decline']"
+    },
+    {
+      "id": "termly",
+      "banner": "#termly-code-snippet-support, [class*='termly-styles']",
+      "reject": "[id*='termly-reject'], button[class*='termly'][class*='decline']"
+    },
+    {
+      "id": "cookielaw",
+      "banner": "#cookielaw-icon, #cookie-law-info-bar",
+      "reject": "#cookie_action_close_header_reject, .cli-plugin-button.cli-plugin-main-button"
+    },
+    {
+      "id": "gdpr-cookie-notice",
+      "banner": "#gdprcookienotice, .gdpr-cookie-notice",
+      "reject": "#gdprcookienotice-decline, .gdpr-cookie-notice-decline"
+    },
+    {
+      "id": "generic-aria",
+      "banner": "[role='dialog'][aria-label*='cookie' i], [role='dialog'][aria-label*='consent' i], [role='alertdialog'][aria-label*='cookie' i]",
+      "reject": "[role='dialog'] button[aria-label*='reject' i], [role='dialog'] button[aria-label*='decline' i], [role='dialog'] button[aria-label*='refuse' i]"
+    },
+    {
+      "id": "generic-id",
+      "banner": "#cookie-banner, #cookie-consent, #cookie-notice, #cookie-bar, #cookieBanner, #cookieConsent, #cookieNotice, #consent-banner, #gdpr-banner, #gdpr-consent",
+      "reject": "#reject-all-cookies, #decline-cookies, #cookie-reject, #refuse-cookies, #deny-cookies"
+    },
+    {
+      "id": "generic-class",
+      "banner": ".cookie-banner, .cookie-consent, .cookie-notice, .cookie-bar, .gdpr-banner, .gdpr-consent, .consent-banner, .consent-popup",
+      "reject": ".reject-all, .decline-all, .cookie-reject, .refuse-cookies, .deny-cookies, .no-cookies"
+    }
+  ],
+  "rejectTextPatterns": [
+    "reject all",
+    "decline all",
+    "refuse all",
+    "deny all",
+    "reject cookies",
+    "decline cookies",
+    "only necessary",
+    "only essential",
+    "necessary only",
+    "essential only",
+    "continue without",
+    "use necessary only"
+  ]
+}

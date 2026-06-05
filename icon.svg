@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <clipPath id="roundclip">
+      <rect width="128" height="128" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect width="128" height="128" rx="28" fill="#0e0e10"/>
+
+  <!-- Subtle inner border -->
+  <rect x="1" y="1" width="126" height="126" rx="27" fill="none" stroke="rgba(249,115,22,0.25)" stroke-width="1.5"/>
+
+  <!-- Cookie body -->
+  <circle cx="64" cy="64" r="38" fill="#c2773a"/>
+  <circle cx="64" cy="64" r="38" fill="url(#cookiegrad)" opacity="0.6"/>
+
+  <!-- Cookie texture cracks -->
+  <path d="M64 30 Q70 45 64 55 Q58 65 64 78 Q68 88 64 98" stroke="#8B5020" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.7"/>
+  <path d="M30 64 Q45 58 55 64 Q65 70 78 64 Q88 60 98 64" stroke="#8B5020" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Chocolate chips -->
+  <ellipse cx="52" cy="50" rx="5" ry="4.5" fill="#3d1f08" transform="rotate(-15 52 50)"/>
+  <ellipse cx="76" cy="48" rx="4.5" ry="4" fill="#3d1f08" transform="rotate(10 76 48)"/>
+  <ellipse cx="48" cy="72" rx="4" ry="4.5" fill="#3d1f08" transform="rotate(-8 48 72)"/>
+  <ellipse cx="74" cy="74" rx="5" ry="4" fill="#3d1f08" transform="rotate(12 74 74)"/>
+  <ellipse cx="63" cy="63" rx="4" ry="4.5" fill="#3d1f08" transform="rotate(-5 63 63)"/>
+
+  <!-- Strike-through slash (the "killer") -->
+  <line x1="30" y1="98" x2="98" y2="30" stroke="#f97316" stroke-width="8" stroke-linecap="round"/>
+  <!-- Slash outline for depth -->
+  <line x1="30" y1="98" x2="98" y2="30" stroke="#0e0e10" stroke-width="12" stroke-linecap="round" opacity="0.3"/>
+  <line x1="30" y1="98" x2="98" y2="30" stroke="#f97316" stroke-width="7" stroke-linecap="round"/>
+
+  <defs>
+    <radialGradient id="cookiegrad" cx="40%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#e8923f" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#9a5520" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>

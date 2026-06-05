@@ -1,0 +1,15 @@
+{
+  "name": "cookie-consent-killer",
+  "version": "1.0.0",
+  "description": "",
+  "main": "content.js",
+  "scripts": {
+    "test": "node test.js && node test-popup.js && node test-background.js && node test-features.js && node test-sanity.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "sharp": "^0.34.5"
+  }
+}
